@@ -1,7 +1,7 @@
 # muni-511-proxy
 
-Cloudflare Worker that sits between the two arrival-time apps and 511.org, so
-the 511 API key is a Worker secret instead of text in a public `script.js`.
+Cloudflare Worker that serves 511.org arrival data to the two arrival-time
+apps, with a stop allowlist and short-lived caching.
 
 Used by:
 
@@ -53,8 +53,7 @@ CORS headers are sent only to the origins in `ALLOWED_ORIGINS`
 (`wrangler.jsonc`, comma-separated; default `https://conceitedengineering.github.io`).
 The apps make plain `GET` requests, so no preflight is involved.
 
-The proxy is public: anyone can ask it for the nine stops above. What it
-removes is the ability to take the key and use it elsewhere.
+The proxy is public: anyone can ask it for the nine stops above.
 
 ## Set the secret
 
