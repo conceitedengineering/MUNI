@@ -1,0 +1,12 @@
+{
+  "name": "muni-511-proxy",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "workers_dev": true,
+  "vars": {
+    // Comma-separated list of origins that get CORS headers.
+    "ALLOWED_ORIGINS": "https://conceitedengineering.github.io"
+  }
+  // The 511 key is NOT configured here. Set it with:
+  //   npx wrangler secret put API_KEY_511
+}
